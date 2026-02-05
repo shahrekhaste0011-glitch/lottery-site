@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Lottery</h2>
+
+<p id="result">-</p>
+
+<button onclick="draw()">Draw</button>
+
+<script>
+function draw(){
+ let number = Math.floor(Math.random()*90)+1;
+ document.getElementById("result").innerText = number;
+}
+</script>
+
+</body>
+</html>
